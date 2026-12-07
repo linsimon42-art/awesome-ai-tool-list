@@ -70,7 +70,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
-## Audio & Speech
+## Audio & Speech  - [SFXMint](https://sfxmint.com/) - A free library of AI-generated sound effects for apps, games and videos.   - `Free` `audio` `sound effects` `CC0`   - Download sound effects without an account.
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
   - **Tags**: `Free` `Subscription` `AI` `Voice` `Text-to-Speech`
